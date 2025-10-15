@@ -1,0 +1,88 @@
+.application_container {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 80px 20px;
+}
+
+.application_title {
+	font-size: 50px;
+	font-weight: 600;
+	color: #444444;
+	margin: 0 0 30px 0;
+	text-align: center;
+}
+
+.form {
+	width: 560px;
+	border: 2px solid #6b6b6b;
+	padding: 30px 35px 30px 35px;
+	box-sizing: border-box;
+}
+
+.input_container {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 20px;
+	color: #333333;
+	font-size: 15px;
+}
+
+.input,
+.textarea {
+	margin-top: 10px;
+	box-sizing: border-box;
+	width: 100%;
+	border: 1px solid #7a7a7a;
+	padding: 10px 10px;
+	font-size: 15px;
+	color: #222;
+	outline: none;
+}
+
+.input {
+	height: 35px;
+}
+
+.textarea {
+	min-height: 120px;
+	padding: 10px;
+	resize: none;
+}
+
+.button {
+	display: block;
+	margin: auto;
+	background: #d9d9d9;
+	border: 1px solid #bdbdbd;
+	color: #333;
+	padding: 10px 35px;
+	font-size: 15px;
+	cursor: pointer;
+}
+
+.button:hover {
+	background: #cfcfcf;
+}
+
+.button:active {
+	background: #bfbfbf;
+}
+
+.button:disabled {
+	background: #f5f5f5;
+	color: #a1a1a1;
+	border: 1px solid #e1e1e1;
+	cursor: not-allowed;
+}
+
+.input_error {
+	border-color: #ff3b3b;
+}
+
+.error_text {
+	color: #ff3b3b;
+	font-size: 13px;
+	margin-top: 5px;
+}
